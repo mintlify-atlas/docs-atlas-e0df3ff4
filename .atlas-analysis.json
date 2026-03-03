@@ -1,0 +1,98 @@
+{
+  "projectType": "cli-tool",
+  "projectName": "Spotify to YouTube Music",
+  "projectDescription": "A powerful Python CLI tool to migrate your Spotify playlists to YouTube Music with smart search and dual authentication support.",
+  "theme": "palm",
+  "primaryColor": "#1DB954",
+  "lightColor": "#FF0000",
+  "darkColor": "#282828",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/spotify-setup",
+              "configuration/youtube-setup",
+              "configuration/environment-variables"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Usage",
+        "groups": [
+          {
+            "group": "Guide",
+            "pages": [
+              "usage/step-by-step",
+              "usage/authentication",
+              "usage/running-migration"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "usage/browser-auth",
+              "usage/oauth-setup",
+              "usage/migration-reports"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Reference",
+        "groups": [
+          {
+            "group": "Code Reference",
+            "pages": [
+              "reference/cli-options",
+              "reference/modules",
+              "reference/error-handling"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Help",
+        "groups": [
+          {
+            "group": "Support",
+            "pages": [
+              "help/troubleshooting",
+              "help/faq",
+              "help/legal"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Spotify API integration with OAuth authentication",
+    "Dual YouTube Music authentication (Browser Auth and OAuth)",
+    "Smart search algorithm with name cleaning and fallback strategies",
+    "Interactive CLI with progress tracking using tqdm",
+    "Detailed migration reports with success/failure categorization",
+    "Automatic retry logic for API errors and rate limiting"
+  ],
+  "publicApiSurface": [
+    "python migrar_spotify_a_youtube.py - Main CLI entry point",
+    "migrar() - Core migration function",
+    "conectar_spotify() - Spotify authentication",
+    "conectar_youtube() - YouTube Music authentication",
+    "buscar_en_youtube() - YouTube search with fallback",
+    "crear_playlist_yt() - YouTube playlist creation",
+    "agregar_cancion_a_playlist() - Add song to playlist"
+  ]
+}
